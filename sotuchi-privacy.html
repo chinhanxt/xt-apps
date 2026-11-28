@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư – Sổ Thu Chi</title>
+<meta name="description" content="Chính sách quyền riêng tư của ứng dụng Sổ Thu Chi: dữ liệu chỉ nằm trên máy, không Internet, không quảng cáo.">
+<style>
+  :root { --bg:#f2f2f7; --card:#fff; --ink:#111114; --muted:#6e6e73; --accent:#007aff; --line:#e5e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#000; --card:#1c1c1e; --ink:#f5f5f7; --muted:#98989f; --accent:#0a84ff; --line:#38383a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 18px 64px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom: 8px; }
+  .logo { width:52px; height:52px; border-radius:12px; flex:none;
+    background: linear-gradient(135deg,#3d9bff,#0060df); color:#fff; font-weight:700; font-size:34px;
+    display:flex; align-items:center; justify-content:center; position:relative; }
+  .logo::after { content:""; position:absolute; top:9px; right:7px; width:9px; height:9px; border-radius:50%;
+    background:#34e07a; border:2px solid #fff; }
+  h1 { font-size: 28px; line-height:1.2; margin:0; letter-spacing:-.5px; }
+  .meta { color:var(--muted); font-size:14px; margin: 4px 0 22px; }
+  nav { margin: 0 0 22px; font-size:14px; }
+  nav a { color:var(--accent); text-decoration:none; margin-right:14px; }
+  section { background:var(--card); border-radius:18px; padding: 6px 20px 14px; margin-bottom: 16px; }
+  h2 { font-size: 19px; margin: 18px 0 6px; letter-spacing:-.2px; }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); }
+  ul { padding-left: 20px; margin: 6px 0; }
+  .table { width:100%; overflow-x:auto; }
+  table { border-collapse: collapse; width:100%; font-size: 14px; min-width: 520px; }
+  th, td { text-align:left; vertical-align:top; padding: 9px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight:600; }
+  .pill { display:inline-block; background: rgba(52,199,89,.14); color:#1e9150; border-radius: 999px;
+    padding: 2px 10px; font-size: 13px; font-weight:600; margin: 2px 4px 2px 0; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 13px; text-align:center; margin-top: 26px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">đ</div>
+    <div>
+      <h1>Chính sách quyền riêng tư</h1>
+      <div class="muted">Sổ Thu Chi · ứng dụng Android của nhà phát triển xT</div>
+    </div>
+  </header>
+  <p class="meta">Cập nhật: 25/11/2026 · Mã gói: <code>com.chinhan.bank_tracker_lite</code></p>
+  <nav><a href="#vi">Tiếng Việt</a><a href="#en">English</a></nav>
+
+  <div id="vi">
+  <section>
+    <h2>1. Tóm tắt</h2>
+    <p>Sổ Thu Chi là sổ thu chi cá nhân chạy hoàn toàn trên điện thoại của bạn.</p>
+    <p><span class="pill">Không Internet</span><span class="pill">Không tài khoản</span><span class="pill">Không quảng cáo</span><span class="pill">Không phân tích</span></p>
+    <p>Ứng dụng không có quyền truy cập Internet. Chúng tôi không thu thập, không nhận và không chia sẻ dữ liệu của bạn.</p>
+  </section>
+
+  <section>
+    <h2>2. Dữ liệu ứng dụng xử lý</h2>
+    <div class="table"><table>
+      <tr><th>Dữ liệu</th><th>Nguồn</th><th>Mục đích</th><th>Lưu ở đâu</th></tr>
+      <tr><td>Giao dịch bạn tự nhập (số tiền, thu/chi, danh mục, ghi chú, thời gian)</td><td>Bạn nhập</td><td>Hiển thị sổ thu chi, thống kê</td><td>Bộ nhớ riêng của ứng dụng trên máy</td></tr>
+      <tr><td>Nội dung thông báo biến động số dư từ app ngân hàng/ví (tiêu đề, nội dung, tên app, thời gian)</td><td>Quyền “Truy cập thông báo” của Android, chỉ khi bạn bật</td><td>Tự nhận số tiền, số dư, nội dung để ghi sổ hoặc đưa vào Chờ duyệt</td><td>Bộ nhớ riêng của ứng dụng trên máy</td></tr>
+      <tr><td>Biểu tượng của app ngân hàng/ví đã cài</td><td>Android (PackageManager)</td><td>Hiển thị cạnh giao dịch</td><td>Chỉ trong bộ nhớ tạm khi app đang mở</td></tr>
+    </table></div>
+    <p>Ứng dụng <strong>bỏ qua ngay</strong> mọi thông báo không phải biến động số dư (tin nhắn, mạng xã hội, email…), <strong>không bao giờ lưu mã OTP / mã xác thực</strong>, và cấu hình để Android không chuyển thông báo hội thoại cho ứng dụng.</p>
+  </section>
+
+  <section>
+    <h2>3. Quyền “Truy cập thông báo”</h2>
+    <ul>
+      <li>Chỉ dùng cho tính năng cốt lõi: tự ghi thu chi từ thông báo ngân hàng/ví điện tử.</li>
+      <li>Trước khi xin quyền, ứng dụng hiển thị màn giải thích rõ dữ liệu được đọc, mục đích và cách thu hồi; chỉ khi bạn chọn “Đồng ý và tiếp tục” ứng dụng mới mở trang Cài đặt.</li>
+      <li>Tạm dừng trong tab <strong>Ngân hàng</strong>, hoặc thu hồi tại <strong>Cài đặt › Thông báo › Truy cập thông báo</strong>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Chia sẻ dữ liệu</h2>
+    <p>Không có. Ứng dụng không gửi dữ liệu ra khỏi máy, không bán, không chia sẻ với bên thứ ba. Dữ liệu được loại khỏi sao lưu đám mây và chuyển máy của Android.</p>
+    <h2>5. Lưu giữ và xóa</h2>
+    <ul>
+      <li>Dữ liệu tồn tại cho tới khi bạn xóa.</li>
+      <li>Xóa một giao dịch trong Lịch sử (vuốt, hoặc mở giao dịch › Xóa).</li>
+      <li>Xóa toàn bộ: tab <strong>Ngân hàng › Xóa toàn bộ dữ liệu</strong>. Gỡ ứng dụng cũng xóa sạch dữ liệu.</li>
+    </ul>
+    <h2>6. Bảo mật</h2>
+    <p>Dữ liệu nằm trong vùng lưu trữ riêng của ứng dụng do Android bảo vệ; ứng dụng khác không đọc được.</p>
+    <h2>7. Trẻ em</h2>
+    <p>Ứng dụng không hướng tới trẻ em dưới 13 tuổi.</p>
+    <h2>8. Thay đổi</h2>
+    <p>Nếu chính sách thay đổi, phiên bản mới sẽ được đăng tại trang này kèm ngày cập nhật.</p>
+    <h2>9. Liên hệ</h2>
+    <p>Nhà phát triển: <strong>xT</strong><br>Email hỗ trợ: <a href="mailto:xtchinhan@gmail.com">xtchinhan@gmail.com</a></p>
+  </section>
+  </div>
+
+  <div id="en" lang="en">
+  <section>
+    <h2>Privacy Policy (English)</h2>
+    <p>Sổ Thu Chi is a personal expense tracker that runs entirely on your device. It has <strong>no Internet permission</strong>, no accounts, no ads and no analytics. We never collect, receive or share your data.</p>
+    <ul>
+      <li><strong>What is processed:</strong> transactions you enter, and — only if you enable Notification access — balance-change notifications from banking/e-wallet apps (title, text, app name, time). Installed bank app icons are read from Android only to display them, and kept in memory.</li>
+      <li><strong>What is ignored:</strong> every other notification (messages, social apps, email). One-time passwords are never stored; conversation notifications are excluded at the system level.</li>
+      <li><strong>Disclosure:</strong> a clear in-app explanation is shown before you are sent to the system settings. You can pause in the Bank tab or revoke in Settings › Notifications › Notification access.</li>
+      <li><strong>Sharing:</strong> none. Data never leaves the device and is excluded from cloud backup and device transfer.</li>
+      <li><strong>Deletion:</strong> delete single transactions in History, or everything via Bank › Erase all data. Uninstalling removes all data.</li>
+      <li><strong>Children:</strong> not directed at children under 13.</li>
+      <li><strong>Contact:</strong> developer xT · <a href="mailto:xtchinhan@gmail.com">xtchinhan@gmail.com</a></li>
+    </ul>
+  </section>
+  </div>
+
+  <footer>© 2026 xT · Sổ Thu Chi</footer>
+</main>
+</body>
+</html>
